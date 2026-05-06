@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.egg-info/
+.python-version
+
+# Firmware/tool blobs are committed in-repo. Keep .gitkeep markers so
+# the dirs exist even before any blobs are added.

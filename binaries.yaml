@@ -1,0 +1,11 @@
+# Inventory of binaries shipped in-repo. Each entry's `path` is relative
+# to the workspace root (where this file lives). `sha256` is the expected
+# hash of the file on disk, verified at procedure runtime.
+artifacts:
+  device_a_fw:
+    path: binaries/fw/device_a.txt
+    sha256: d9aa80aec2690e25de12957c0ce1cb9a0b7107b2fdb3a1d12d013bfd75ca756e
+
+  device_b_fw:
+    path: binaries/fw/device_b.txt
+    sha256: d0518eadc0893134417c5c985006790d632a88e2113e5020bc223297d0ac0c42

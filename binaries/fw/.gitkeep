@@ -1,0 +1,1 @@
+# Firmware blobs land here at runtime via common.phases:download_binaries

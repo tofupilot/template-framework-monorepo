@@ -1,0 +1,18 @@
+[project]
+name = "ft-device-a"
+version = "0.1.0"
+description = "Device A factory test procedure."
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "common",
+]
+
+[tool.uv.sources]
+common = { workspace = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["phases"]

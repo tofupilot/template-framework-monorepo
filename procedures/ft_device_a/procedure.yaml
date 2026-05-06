@@ -1,0 +1,22 @@
+name: Device A factory test
+version: 0.1.0
+description: Validates Device A PCB after assembly.
+
+unit:
+  serial_number:
+    default_value: AAA12345678
+    placeholder: AAA12345678
+  part_number:
+    default_value: device_a
+
+execution:
+  on_first_failure: continue
+
+main:
+  - name: Verify binaries
+    python: common.phases:verify_binaries
+    timeout: 30s
+  - name: Self test
+    python: phases.self_test:run_self_test
+  - name: Summary
+    python: common.phases:write_summary

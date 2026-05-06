@@ -1,0 +1,3 @@
+device_b firmware blob v0.1.0
+build: 2026-05-06
+checksum-self: stored separately in binaries.yaml
